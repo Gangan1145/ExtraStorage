@@ -82,4 +82,4 @@
 
 ## 反馈
 
-- 优先提交 Issue 至：[共同维护的插件库](https://github.com/ICU-Club/ExtraStorage.git)](https://github.com/Gangan1145/ExtraStorage.git)
+- 优先提交 Issue 至：[[共同维护的插件库](https://github.com/ICU-Club/ExtraStorage.git)](https://github.com/Gangan1145/ExtraStorage.git)
